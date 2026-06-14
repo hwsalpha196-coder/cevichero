@@ -2,7 +2,7 @@ import { useState } from 'react'
 import styles from './Pedido.module.css'
 
 // ← CAMBIA ESTE NÚMERO POR EL TUYO (con código de país, sin + ni espacios)
-const WHATSAPP_NUM = '526640000000'
+const WHATSAPP_NUM = '526658457365'
 
 export default function Pedido({ cart, onChangeQty }) {
   const [form, setForm] = useState({ nombre: '', telefono: '', entrega: '', direccion: '', notas: '' })
