@@ -1,0 +1,57 @@
+.menu-section { background: var(--gray-light); }
+
+.menu-tabs {
+  display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 36px;
+}
+.tab-btn {
+  background: var(--white); color: var(--navy);
+  border: 2px solid var(--gray-mid); padding: 8px 20px;
+  border-radius: 100px; font-size: 0.88rem; font-weight: 500;
+  cursor: pointer; transition: all 0.2s; font-family: 'Inter', sans-serif;
+}
+.tab-btn.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.tab-btn:hover:not(.active) { border-color: var(--navy); }
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 22px;
+}
+
+.menu-card {
+  background: var(--white); border-radius: 14px; overflow: hidden;
+  box-shadow: 0 2px 12px rgba(13,43,94,0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.menu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(13,43,94,0.13);
+}
+
+.card-img {
+  height: 160px;
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3.8rem;
+}
+
+.card-body { padding: 16px 18px 18px; }
+.card-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 5px;
+}
+.card-desc {
+  font-size: 0.82rem; color: var(--text-muted);
+  line-height: 1.5; margin-bottom: 14px;
+}
+.card-footer {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.card-price { font-size: 1.1rem; font-weight: 700; color: var(--navy); }
+.add-btn {
+  background: var(--navy); color: var(--white); border: none;
+  width: 34px; height: 34px; border-radius: 50%; font-size: 1.3rem;
+  cursor: pointer; transition: background 0.2s;
+  display: flex; align-items: center; justify-content: center;
+}
+.add-btn:hover { background: var(--teal); }

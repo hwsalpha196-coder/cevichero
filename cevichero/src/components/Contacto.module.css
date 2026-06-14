@@ -1,0 +1,11 @@
+.section { padding: 80px 5%; background: var(--gray-light); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.infoBlock { margin-bottom: 20px; }
+.infoBlock h4 { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); margin-bottom: 4px; }
+.infoBlock p { font-size: 0.95rem; color: var(--navy); font-weight: 500; line-height: 1.5; }
+.waLink { display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: white; border-radius: 10px; padding: 13px 24px; text-decoration: none; font-weight: 700; font-size: 0.95rem; margin-top: 16px; transition: background 0.2s; }
+.waLink:hover { background: #128C7E; }
+.mapPlaceholder { background: var(--white); border-radius: 14px; height: 280px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; border: 2px dashed var(--gray-mid); }
+.mapPlaceholder span { font-size: 3rem; }
+.mapPlaceholder p { color: var(--text-muted); font-size: 0.9rem; text-align: center; line-height: 1.5; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }

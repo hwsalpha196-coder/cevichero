@@ -1,0 +1,19 @@
+.section { padding: 80px 5%; background: var(--white); }
+.layout { display: grid; grid-template-columns: 1fr 420px; gap: 48px; align-items: start; }
+.cartPanel { background: var(--gray-light); border-radius: 16px; padding: 28px; position: sticky; top: 88px; }
+.cartTitle { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--navy); margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
+.badge { background: var(--teal); color: var(--white); font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 100px; font-family: 'Inter', sans-serif; }
+.cartItems { min-height: 80px; margin-bottom: 18px; }
+.empty { color: var(--text-muted); font-size: 0.9rem; text-align: center; padding: 24px 0; }
+.cartItem { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--gray-mid); }
+.itemName { flex: 1; font-size: 0.9rem; font-weight: 500; color: var(--navy); }
+.qty { display: flex; align-items: center; gap: 6px; }
+.qtyBtn { width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--gray-mid); background: var(--white); cursor: pointer; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; transition: all 0.15s; }
+.qtyBtn:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.qtyNum { font-size: 0.88rem; font-weight: 600; min-width: 18px; text-align: center; }
+.itemPrice { font-size: 0.9rem; font-weight: 700; color: var(--navy); min-width: 56px; text-align: right; }
+.cartTotal { display: flex; justify-content: space-between; align-items: center; padding: 14px 0 0; font-weight: 700; color: var(--navy); font-size: 1.05rem; }
+.waBtn { display: flex; align-items: center; justify-content: center; gap: 10px; background: #25D366; color: var(--white); border: none; border-radius: 10px; padding: 14px 20px; font-size: 1rem; font-weight: 700; cursor: pointer; width: 100%; transition: background 0.2s, transform 0.15s; margin-top: 16px; }
+.waBtn:hover { background: #128C7E; transform: translateY(-1px); }
+.hint { font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: 10px; }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }

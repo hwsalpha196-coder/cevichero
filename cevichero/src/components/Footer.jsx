@@ -1,0 +1,8 @@
+import styles from './Footer.module.css'
+export default function Footer() {
+  return (
+    <footer className={styles.footer}>
+      <p>© 2025 <strong>Mariscos El Cevichero</strong> · Tijuana, B.C. · Hecho con ❤️ y mucho limón 🍋</p>
+    </footer>
+  )
+}
