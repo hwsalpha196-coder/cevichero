@@ -10,16 +10,14 @@ export default function Contacto() {
       <div className={styles.grid}>
         <div>
           <div className={styles.infoBlock}>
-            <h4>📍 Dirección</h4>
-            <p>Calle Ejemplo 123, Col. Centro<br/>Tijuana, B.C.</p>
           </div>
           <div className={styles.infoBlock}>
             <h4>⏰ Horario</h4>
-            <p>Lunes a Domingo<br/>10:00 AM – 8:00 PM</p>
+            <p>Sabado a Domingo<br/>9:00 AM – 8:00 PM</p>
           </div>
           <div className={styles.infoBlock}>
             <h4>📱 WhatsApp</h4>
-            <p>664 000 0000</p>
+            <p>6658457365</p>
           </div>
           <a href="https://wa.me/526640000000?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" rel="noreferrer" className={styles.waLink}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -31,7 +29,7 @@ export default function Contacto() {
         </div>
         <div className={styles.mapPlaceholder}>
           <span>📍</span>
-          <p>Tijuana, B.C.<br/><small>Mapa de ubicación</small></p>
+          <p>Tecate, B.C.<br/><small>Mapa de ubicación</small></p>
         </div>
       </div>
     </section>

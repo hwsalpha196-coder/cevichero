@@ -3,10 +3,12 @@ import { productos } from '../data/productos'
 import styles from './Menu.module.css'
 
 const TABS = [
-  { key: 'todos',    label: 'Todos'    },
-  { key: 'clamatos', label: 'Clamatos' },
-  { key: 'mariscos', label: 'Mariscos' },
-  { key: 'botanas',  label: 'Botanas'  },
+  { key: 'todos',      label: 'Todos'        },
+  { key: 'mariscos',  label: 'Mariscos'     },
+  { key: 'botanas',   label: 'Botanas'      },
+  { key: 'charolas',  label: 'Charolas 🤝'  },
+  { key: 'preparadas',label: 'Preparadas 🍺' },
+  { key: 'clamatos',  label: 'Clamatos'     },
 ]
 
 export default function Menu({ onAdd }) {
@@ -36,7 +38,12 @@ export default function Menu({ onAdd }) {
       <div className={styles.grid}>
         {filtered.map(p => (
           <div key={p.id} className={styles.card}>
-            <div className={styles.cardImg}>{p.emoji}</div>
+            <div className={styles.cardImg}>
+              {p.img
+                ? <img src={p.img} alt={p.nombre} style={{ width:'100%', height:'100%', objectFit:'cover' }} />
+                : <span>{p.emoji}</span>
+              }
+            </div>
             <div className={styles.cardBody}>
               <div className={styles.cardName}>{p.nombre}</div>
               <div className={styles.cardDesc}>{p.desc}</div>
@@ -48,6 +55,8 @@ export default function Menu({ onAdd }) {
           </div>
         ))}
       </div>
+
+      <p className={styles.nota}>⭐ Las charolas individuales son para 2 personas</p>
     </section>
   )
 }
